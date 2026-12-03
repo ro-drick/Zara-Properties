@@ -1,0 +1,6 @@
+{
+  "name": "Zara Properties",
+  "description": "Contemporary Dubai real estate consultancy specialising in residential sales, lettings, and property advisory across Dubai, UAE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

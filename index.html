@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zara Properties | Dubai Real Estate Advisory — Find Your Place in Dubai</title>
+  <meta name="description" content="Zara Properties is a contemporary Dubai residential consultancy specialising in buying, selling, renting, and property management across Dubai, UAE.">
+  <link rel="canonical" href="https://zaraproperties.example/index.html">
+  <meta property="og:title" content="Zara Properties | Find Your Place in Dubai">
+  <meta property="og:description" content="Thoughtfully selected properties. Local insight. A better way to move across Dubai, UAE.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Zara Properties",
+    "description": "Contemporary residential real estate consultancy in Dubai, UAE.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Business Bay, Dubai",
+      "addressCountry": "AE"
+    },
+    "telephone": "+971500000000",
+    "email": "hello@zaraproperties.example"
+  }
+  </script>
+</head>
+<body data-page="home">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <div>
+              <span class="t-eyebrow">Dubai Residential Consultancy</span>
+              <h1 id="hero-heading" class="hero__headline">Find your place in Dubai.</h1>
+              <p class="hero__sub">Thoughtfully selected properties. Local insight. A better way to move.</p>
+            </div>
+
+            <div>
+              <form class="hero-search" id="hero-search-form" aria-label="Property Search">
+                <input type="hidden" id="hero-transaction" name="transaction" value="buy">
+                <div class="hero-search__tabs" role="tablist" aria-label="Transaction Type">
+                  <button type="button" id="hero-tab-buy" class="hero-search__tab is-active" role="tab" aria-selected="true">Buy</button>
+                  <button type="button" id="hero-tab-rent" class="hero-search__tab" role="tab" aria-selected="false">Rent</button>
+                </div>
+                <div class="hero-search__fields">
+                  <div class="form-field">
+                    <label class="form-label" for="hero-location">Location</label>
+                    <select class="form-control" id="hero-location" name="location">
+                      <option value="all">All Dubai areas</option>
+                      <option value="Dubai Marina">Dubai Marina</option>
+                      <option value="Downtown Dubai">Downtown Dubai</option>
+                      <option value="Palm Jumeirah">Palm Jumeirah</option>
+                      <option value="Business Bay">Business Bay</option>
+                      <option value="JVC">Jumeirah Village Circle (JVC)</option>
+                      <option value="Arabian Ranches">Arabian Ranches</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-label" for="hero-type">Property type</label>
+                    <select class="form-control" id="hero-type" name="type">
+                      <option value="all">Any type</option>
+                      <option value="Apartment">Apartment</option>
+                      <option value="Penthouse">Penthouse</option>
+                      <option value="Villa">Villa</option>
+                      <option value="Townhouse">Townhouse</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-label" for="hero-bedrooms">Bedrooms</label>
+                    <select class="form-control" id="hero-bedrooms" name="bedrooms">
+                      <option value="">Any</option>
+                      <option value="1">1+ Bed</option>
+                      <option value="2">2+ Beds</option>
+                      <option value="3">3+ Beds</option>
+                      <option value="4">4+ Beds</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-label" for="hero-budget">Max budget (AED)</label>
+                    <select class="form-control" id="hero-budget" name="maxPrice">
+                      <option value="">Any budget</option>
+                      <option value="2000000">Up to AED 2,000,000</option>
+                      <option value="3500000">Up to AED 3,500,000</option>
+                      <option value="5000000">Up to AED 5,000,000</option>
+                      <option value="15000000">Up to AED 15,000,000</option>
+                    </select>
+                  </div>
+                  <button type="submit" class="btn btn--primary hero-search__submit">Search</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="hero__media">
+            <img src="./assets/images/dubai-hero-waterfront.jpg" alt="Contemporary glass and limestone residential tower overlooking the Dubai Marina waterfront promenade" onerror="window.zaraHandleImgError(this)">
+            <div class="hero__caption">Illustrative architectural showcase · Dubai waterfront residences</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Properties -->
+    <section class="section section--surface" aria-labelledby="selected-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="t-eyebrow">Curated Portfolio</span>
+            <h2 id="selected-heading" class="section-header__title">Selected properties</h2>
+            <p class="section-header__sub">A sample of apartments, townhouses, and villas across Dubai. All listings shown are illustrative demo entries.</p>
+          </div>
+          <a href="properties.html" class="text-link">View all properties</a>
+        </div>
+
+        <div class="selected-grid" id="home-selected-properties"></div>
+      </div>
+    </section>
+
+    <!-- Brand Introduction -->
+    <section class="section" aria-labelledby="brand-heading">
+      <div class="container">
+        <div class="brand-split">
+          <div class="media-frame media-frame--16x9">
+            <img src="./assets/images/dubai-architectural-detail.jpg" alt="Fluted travertine residential gallery courtyard with shallow reflection pool in Dubai" loading="lazy" onerror="window.zaraHandleImgError(this)">
+          </div>
+          <div>
+            <span class="t-eyebrow">Zara Properties</span>
+            <h2 id="brand-heading" class="brand-split__title">Good property decisions begin with the right perspective.</h2>
+            <p class="brand-split__text">Whether you are finding your first home, moving into a new chapter, or exploring Dubai as an investment destination, we bring considered advice and a personal approach to every property journey.</p>
+            <p class="brand-split__text">From your first property search to the final handover, we help you evaluate buildings, neighbourhoods, and pricing with clarity.</p>
+            <div class="brand-split__cta">
+              <a href="about.html" class="btn btn--outline">About Zara Properties</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="section section--surface section--bordered" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="services-layout">
+          <div>
+            <span class="t-eyebrow">Advisory &amp; Representation</span>
+            <h2 id="services-heading" class="section-header__title">Structured support across every stage of residential ownership.</h2>
+            <p class="section-header__sub">Each mandate is handled with direct advisor accountability, architectural attention to presentation, and transparent communication.</p>
+          </div>
+
+          <div class="services-list">
+            <div class="service-row">
+              <span class="service-row__num">01</span>
+              <div>
+                <h3 class="service-row__title">Buying property</h3>
+                <p class="service-row__desc">Requirement scoping, shortlisted viewings, building comparison, offer negotiation, and handover coordination.</p>
+              </div>
+              <a href="buy.html" class="text-link service-row__action">Buyer guide</a>
+            </div>
+
+            <div class="service-row">
+              <span class="service-row__num">02</span>
+              <div>
+                <h3 class="service-row__title">Selling property</h3>
+                <p class="service-row__desc">Comparable pricing appraisals, architectural photography, buyer screening, and transfer support.</p>
+              </div>
+              <a href="sell.html" class="text-link service-row__action">Request appraisal</a>
+            </div>
+
+            <div class="service-row">
+              <span class="service-row__num">03</span>
+              <div>
+                <h3 class="service-row__title">Renting property</h3>
+                <p class="service-row__desc">Tailored residential search, accompanied viewings, lease term clarity, and move-in coordination.</p>
+              </div>
+              <a href="rent.html" class="text-link service-row__action">Rental search</a>
+            </div>
+
+            <div class="service-row">
+              <span class="service-row__num">04</span>
+              <div>
+                <h3 class="service-row__title">Landlord services</h3>
+                <p class="service-row__desc">Tenant sourcing, referencing, contract administration, key handover inventories, and ongoing property management.</p>
+              </div>
+              <a href="landlords.html" class="text-link service-row__action">Landlord support</a>
+            </div>
+
+            <div class="service-row">
+              <span class="service-row__num">05</span>
+              <div>
+                <h3 class="service-row__title">Property advisory</h3>
+                <p class="service-row__desc">District-level context, floorplan evaluation, and residential portfolio planning for local and overseas clients.</p>
+              </div>
+              <a href="contact.html" class="text-link service-row__action">Book consultation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Dubai -->
+    <section class="section" aria-labelledby="explore-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="t-eyebrow">Neighbourhood Perspectives</span>
+            <h2 id="explore-heading" class="section-header__title">Explore Dubai</h2>
+            <p class="section-header__sub">Understand how Dubai’s waterfront, central urban, and villa communities compare in daily character and housing stock.</p>
+          </div>
+          <a href="locations.html" class="text-link">All area guides</a>
+        </div>
+
+        <div class="areas-grid" id="home-areas-grid"></div>
+      </div>
+    </section>
+
+    <!-- Why Zara Properties -->
+    <section class="section section--surface section--bordered" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="t-eyebrow">Our Approach</span>
+            <h2 id="why-heading" class="section-header__title">Why Zara Properties</h2>
+            <p class="section-header__sub">Property decisions, made with perspective—built on clear communication rather than volume sales tactics.</p>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <div>
+            <span class="principle-item__num">01</span>
+            <h3 class="principle-item__title">Local market knowledge</h3>
+            <p class="principle-item__copy">Practical familiarity with building layouts, aspect, and community infrastructure across Dubai.</p>
+          </div>
+          <div>
+            <span class="principle-item__num">02</span>
+            <h3 class="principle-item__title">Personalised guidance</h3>
+            <p class="principle-item__copy">Direct advisor continuity shaped around how you intend to live in or hold the property.</p>
+          </div>
+          <div>
+            <span class="principle-item__num">03</span>
+            <h3 class="principle-item__title">Carefully selected listings</h3>
+            <p class="principle-item__copy">Shortlists focused on well-proportioned homes rather than repetitive portal noise.</p>
+          </div>
+          <div>
+            <span class="principle-item__num">04</span>
+            <h3 class="principle-item__title">Clear communication</h3>
+            <p class="principle-item__copy">Straightforward updates on viewings, documentation, and pricing context at every step.</p>
+          </div>
+          <div>
+            <span class="principle-item__num">05</span>
+            <h3 class="principle-item__title">End-to-end support</h3>
+            <p class="principle-item__copy">Coordinated guidance from initial search through negotiations and final handover.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Insights -->
+    <section class="section" aria-labelledby="insights-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="t-eyebrow">Journal &amp; Guides</span>
+            <h2 id="insights-heading" class="section-header__title">Insights &amp; perspectives</h2>
+            <p class="section-header__sub">Sample editorial guides covering Dubai residential buying, renting, and neighbourhood evaluation.</p>
+          </div>
+          <a href="insights.html" class="text-link">View all articles</a>
+        </div>
+
+        <div class="articles-grid" id="home-insights-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section section--dark" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <span class="t-eyebrow t-eyebrow--light">Start a Conversation</span>
+            <h2 id="cta-heading" class="cta-band__title">Let’s find the right move.</h2>
+            <p style="margin-top:0.85rem;color:#C2C9C5;max-width:48ch;">Speak directly with a Zara Properties advisor regarding a purchase search, annual rental, or property appraisal in Dubai.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a href="https://wa.me/971500000000" target="_blank" rel="noopener noreferrer" class="btn btn--accent">WhatsApp</a>
+            <a href="tel:+971500000000" class="btn btn--outline-light">+971 50 000 0000</a>
+            <a href="contact.html" class="btn btn--outline-light">Contact Form</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,850 @@
+PROJECT BRIEF: ZARA PROPERTIES — COMPLETE REAL ESTATE WEBSITE
+1. Project Overview
+Design and develop a complete, production-quality real estate website for Zara Properties, a Dubai-based real estate agency specialising in buying, selling and renting residential properties across Dubai, United Arab Emirates.
+Build the entire website using:
+HTML5
+CSS3
+Vanilla JavaScript (ES6+)
+Do not use React, Next.js, Vue, Angular, Tailwind, Bootstrap or other frontend frameworks. Do not use prebuilt website templates.
+The website must be a complete, responsive, multi-page experience rather than a static landing page or visual prototype.
+The finished product should look and function like a professionally commissioned website developed by a high-end digital design studio.
+The website must combine excellent visual design, intuitive property discovery, strong brand identity, detailed property presentation, useful editorial content and effective lead-generation functionality.
+Use fictional but realistic placeholder information wherever necessary. Make all sample data easy to replace before the website goes live.
+Business name: Zara Properties
+Industry: Real Estate
+Location: Dubai, United Arab Emirates
+Services: Buying, selling, renting and property advisory
+Primary currency: AED (United Arab Emirates Dirham)
+Target audience: Property buyers, homeowners, landlords, tenants, investors and international clients interested in Dubai real estate.
+Brand positioning: A contemporary, knowledgeable and client-focused property consultancy that makes navigating Dubai's property market more considered, transparent and straightforward.
+Suggested brand tagline:
+"Find your place in Dubai."
+Alternative supporting message:
+"Property decisions, made with perspective."
+2. CREATIVE DIRECTION AND VISUAL IDENTITY
+Establish an original visual identity rooted in contemporary architecture, modern editorial design and high-end property photography.
+The design should feel:
+Premium but not ostentatious.
+Minimal but not empty.
+Modern but not futuristic.
+Elegant but not predictable.
+Confident but not visually aggressive.
+Editorial but still highly functional.
+Sophisticated without relying on traditional luxury-brand clichés.
+Think architectural publication meets contemporary property consultancy.
+Every design decision should feel deliberate. Use composition, typography, imagery, proportions, contrast and visual rhythm to establish quality.
+Do not imitate an existing real estate brand or website. Develop an original visual language specifically for Zara Properties.
+2.1 Strictly prohibited visual styles
+The following design approaches are explicitly prohibited.
+Anthropic-style aesthetics
+Cream, beige or oatmeal backgrounds as the dominant visual palette.
+Rust, burnt orange or terracotta accent colours.
+Oversized editorial serif headings, particularly italic serif typography.
+The combination of warm neutrals, orange accents and large serif headlines.
+Excessive whitespace used as a substitute for thoughtful composition.
+Generic rounded cards with thin borders and subtle shadows.
+Generic AI-generated website aesthetics
+Purple, blue or pink gradient backgrounds.
+Glassmorphism and translucent floating panels.
+Excessive pill-shaped buttons.
+Generic rounded-card layouts everywhere.
+Decorative blobs, abstract gradients and unnecessary floating elements.
+Repeated three-column feature sections.
+Generic startup-style hero sections with centred text and a button.
+Arbitrary geometric decorations.
+Excessive icon usage.
+Unnecessary animations and scroll effects.
+Stock-template layouts that look interchangeable with thousands of other websites.
+Fake statistics, fabricated testimonials or invented awards presented as genuine.
+Excessive border radii and shadows.
+Overused black-and-gold luxury branding.
+Do not simply replace beige with another colour while retaining the same underlying design language. Develop an entirely different design language.
+2.2 Colour palette
+Create a refined architectural colour system.
+Suggested starting palette:
+Deep graphite: #171B1A
+Secondary charcoal: #252B29
+Crisp white: #FFFFFF
+Cool off-white: #F4F6F5
+Architectural forest green: #315749
+Muted mineral grey: #87918D
+Light divider grey: #DDE2DF
+Use this palette as a starting point and refine it consistently.
+Deep graphite should create strong visual contrast. White and cool off-white should provide clean surfaces. Forest green should be a distinctive but restrained brand accent.
+Avoid unnecessary decorative colour.
+2.3 Typography
+Typography should be a defining feature of the brand.
+Use a contemporary, high-quality sans-serif typeface system.
+Suggested combinations:
+Headings: Manrope or Space Grotesk.
+Body: DM Sans or a similarly refined grotesk.
+UI labels: DM Sans.
+Use strong display typography, clear hierarchy, controlled line lengths, distinctive weight contrasts and considered letter spacing.
+Avoid decorative serif typography, italic editorial headlines and overly futuristic fonts.
+2.4 Layout and composition
+Use a disciplined architectural grid.
+Introduce asymmetrical layouts where appropriate.
+Create visual interest through scale, alignment, proportions and negative space.
+Use sharp or subtly softened rectangular forms.
+Avoid repetitive card-based compositions.
+Establish a clear visual hierarchy.
+Balance information density with breathing room.
+Use strong image-to-text relationships.
+Give property photography meaningful space.
+Create variation between sections rather than repeating the same component pattern.
+Avoid excessive border radii. Buttons should generally be rectangular or subtly rounded, with confident typography and clear interaction states.
+3. PHOTOGRAPHY AND IMAGERY
+Photography is central to the real estate experience.
+Source high-quality property, interior, architecture and lifestyle images from legitimate open image sources such as:
+Unsplash
+Pexels
+Use real image URLs, preferably direct image URLs from reliable image providers.
+Prioritise:
+Contemporary Dubai residential architecture.
+Luxury apartments and penthouses.
+Contemporary villas and townhouses.
+Architectural details and material textures.
+Beautifully composed interior photography.
+Residential developments.
+Dubai neighbourhoods and lifestyle photography.
+Carefully selected exterior and skyline photography.
+Use large, immersive images with intentional cropping and composition. Allow selected properties to dominate the visual experience.
+Avoid generic business stock photography, artificial-looking AI property renders, repeated images, unnecessary decorative illustrations and low-resolution thumbnails.
+Use different images for different properties. Do not repeat the same hero photograph throughout the website.
+Use sensible image aspect ratios and CSS object-fit: cover to preserve consistent compositions.
+Add meaningful alt text to content images.
+Implement lazy loading for below-the-fold images.
+Provide image fallbacks in case an external image fails to load.
+Important: All property listings and their photographs are illustrative demo content. Do not suggest that sample photographs are verified photographs of actual available properties.
+4. WEBSITE ARCHITECTURE
+Build a complete multi-page website with a consistent navigation system and footer.
+Required pages:
+Home
+Properties
+Property Details
+Buy Property
+Rent Property
+Sell Property
+Landlords and Property Management
+About Zara Properties
+Locations / Area Guides
+Individual Area Guide
+Insights / Journal
+Individual Article
+Contact
+Frequently Asked Questions
+Privacy Policy
+Every page must have its own meaningful content and design.
+Navigation, internal links, calls to action and page transitions must work properly.
+Do not create pages that merely repeat the homepage with different headings.
+5. DETAILED PAGE REQUIREMENTS
+PAGE 1: HOMEPAGE
+The homepage should establish the brand immediately and make property discovery easy.
+Navigation
+Create an elegant, well-proportioned header containing:
+Zara Properties wordmark.
+Properties.
+Buy.
+Rent.
+Sell.
+Landlords.
+Areas.
+About.
+Contact.
+A prominent but restrained enquiry action.
+Use a desktop navigation layout and a properly functioning mobile navigation menu.
+The wordmark should be typographic and distinctive. Do not depend on a generic house-shaped logo.
+The header can transition from a transparent treatment over the hero image to a solid surface when scrolling, provided the effect is subtle and functional.
+Hero section
+Use an immersive architectural or Dubai residential photograph.
+Create an asymmetrical composition with:
+Strong left-aligned headline.
+Concise supporting description.
+Prominent property search interface.
+Large photographic area.
+Subtle brand identification.
+Suggested headline:
+"Find your place in Dubai."
+Supporting text:
+"Thoughtfully selected properties. Local insight. A better way to move."
+Property search should include:
+Buy / Rent selection.
+Location.
+Property type.
+Bedrooms.
+Maximum budget.
+Search button.
+The search must work and direct users to the relevant filtered results.
+Do not use a generic centred hero with a gradient background.
+Featured properties
+Introduce a curated property section with the heading:
+"Selected properties"
+Display carefully curated property listings in a visually interesting editorial composition.
+Avoid making every property card identical.
+Each listing should include:
+Main property photograph.
+Sale or rental status.
+Property title.
+Neighbourhood.
+Price in AED.
+Bedrooms.
+Bathrooms.
+Area in square feet.
+Property type.
+View property action.
+Include a link to all properties.
+Brand introduction
+Introduce Zara Properties through a distinctive split-layout section.
+Suggested copy:
+"Good property decisions begin with the right perspective."
+"Whether you're finding your first home, moving into a new chapter or exploring Dubai as an investment destination, we bring considered advice and a personal approach to every property journey."
+Include an image and a link to the About page.
+Services overview
+Present the core services:
+Buying property.
+Selling property.
+Renting property.
+Landlord services.
+Property advisory.
+Use varied compositions, imagery and editorial text rather than identical feature cards.
+Explore Dubai
+Create a visually engaging locations section featuring:
+Dubai Marina.
+Downtown Dubai.
+Palm Jumeirah.
+Business Bay.
+Jumeirah Village Circle (JVC).
+Arabian Ranches.
+Each location should have an image, a short description and a link to its area guide.
+Why Zara Properties
+Introduce the brand's approach and service philosophy.
+Suggested themes:
+Local market knowledge.
+Personalised property guidance.
+Carefully selected listings.
+Clear communication.
+Support throughout the property journey.
+Do not invent numerical performance claims or awards.
+Editorial section
+Feature three sample articles from the Insights section.
+Suggested article topics:
+A guide to buying property in Dubai.
+Understanding Dubai's residential neighbourhoods.
+What tenants should consider when renting in Dubai.
+Contact call to action
+Finish with a strong, visually distinctive contact section.
+Suggested headline:
+"Let's find the right move."
+Include links to WhatsApp, telephone and the contact form.
+PAGE 2: PROPERTY LISTINGS
+Create a fully functional property discovery experience.
+Include:
+Search and filters
+Allow users to filter properties by:
+Buy or rent.
+Location.
+Property type.
+Minimum price.
+Maximum price.
+Bedrooms.
+Bathrooms.
+Property size.
+Furnished / unfurnished, where applicable.
+Include clear filters and reset functionality.
+Search results
+Show:
+Number of matching properties.
+Current search criteria.
+Sort options.
+Responsive property results.
+A useful empty state when there are no matches.
+Sorting should support:
+Price: low to high.
+Price: high to low.
+Newest listings.
+Largest properties.
+Property listing presentation
+Each listing should have:
+Large, attractive photograph.
+Property type.
+Location.
+Price in AED.
+Key specifications.
+Property reference.
+View details action.
+Save/favourite action.
+Use a visually distinctive listing layout. Do not simply create an oversized grid of identical rounded cards.
+Saved properties
+Allow visitors to save properties using localStorage.
+Saved properties should persist when the user refreshes the website.
+Provide a clear active and inactive favourite state.
+Include a way to view saved properties.
+PAGE 3: PROPERTY DETAIL
+This page is one of the most important components of the entire website.
+Each property should have a dedicated detail page with content dynamically populated from the central property dataset.
+Include:
+Property introduction
+Property title.
+Location.
+Price in AED.
+Sale or rental status.
+Property reference.
+Key specifications.
+Photography gallery
+Display large, high-quality photographs.
+Include:
+Main hero photograph.
+Additional gallery photographs.
+Functional next and previous navigation.
+A full-screen or enlarged image viewing experience.
+Accessible image controls.
+Property description
+Write realistic, professionally composed descriptions explaining the property's characteristics, layout, location and lifestyle appeal.
+Property specifications
+Include:
+Bedrooms.
+Bathrooms.
+Built-up area.
+Property type.
+Furnishing status.
+Parking.
+Balcony or terrace.
+Amenities.
+Availability.
+Location information
+Show the property's neighbourhood and an interactive map or map link.
+Google Maps or OpenStreetMap links are acceptable. Do not invent precise property coordinates.
+Agent enquiry panel
+Include a well-designed enquiry panel with:
+Agent name.
+Agent photograph or professional placeholder.
+Telephone number.
+WhatsApp contact.
+Enquiry form.
+Schedule a viewing action.
+The enquiry form should automatically associate the enquiry with the selected property.
+Related properties
+Recommend other properties in similar locations or within a similar price range.
+PAGE 4: BUY PROPERTY
+Create a dedicated buyer landing page.
+Include:
+Strong architectural photography.
+Introduction to Zara Properties' buyer services.
+Property buying process.
+Buyer consultation call to action.
+Featured properties for sale.
+Popular locations.
+Buying FAQs.
+Enquiry form.
+Explain the general journey from initial requirements and property search to viewings, negotiations and transaction support.
+Avoid presenting legal or regulatory claims as definitive professional advice.
+PAGE 5: RENT PROPERTY
+Create a separate rental landing page.
+Include:
+Rental property search.
+Featured rental listings.
+Popular rental neighbourhoods.
+Tenant guidance.
+Viewing requests.
+Rental FAQs.
+Contact information.
+Explain how the agency assists tenants in finding suitable homes.
+PAGE 6: SELL PROPERTY
+Create a seller-focused page designed to generate valuation and listing enquiries.
+Suggested headline:
+"Your property deserves the right approach."
+Include:
+Selling service introduction.
+Property marketing approach.
+Photography and presentation.
+Buyer enquiry management.
+Negotiation support.
+Selling process.
+Seller FAQs.
+Property valuation form
+Include:
+Full name.
+Email.
+Telephone.
+Property location.
+Property type.
+Number of bedrooms.
+Approximate property size.
+Expected selling price.
+Additional information.
+Add proper form validation and a clear confirmation state.
+Do not promise a guaranteed valuation or sale result.
+PAGE 7: LANDLORDS AND PROPERTY MANAGEMENT
+Create a page for property owners who want assistance renting out or managing their properties.
+Include:
+Letting services.
+Tenant sourcing.
+Property marketing.
+Viewing coordination.
+Rental enquiry management.
+Ongoing property management.
+Landlord enquiry form.
+Frequently asked questions.
+Use professional residential photography and an informative editorial layout.
+PAGE 8: ABOUT ZARA PROPERTIES
+Create a polished brand page.
+Include:
+Brand introduction.
+Company philosophy.
+Mission and values.
+Approach to client service.
+Team section with fictional placeholder profiles.
+Professional photographs or appropriate image placeholders.
+Areas of specialisation.
+Contact call to action.
+Suggested brand introduction:
+"Zara Properties was created around a simple belief: finding the right property should feel informed, personal and considered."
+Explain how the agency supports clients buying, selling and renting in Dubai.
+All team biographies and professional credentials must be explicitly treated as sample content, not verified real-world claims.
+Do not invent regulatory registration numbers, professional licences or industry awards.
+PAGE 9: LOCATIONS / AREA GUIDES
+Create an area discovery page featuring different Dubai neighbourhoods.
+Each location should have:
+Distinctive location photography.
+Area name.
+Brief introduction.
+Property types commonly associated with the area.
+Lifestyle and neighbourhood overview.
+Relevant property listings.
+Link to full area guide.
+Required locations:
+Dubai Marina
+Downtown Dubai
+Palm Jumeirah
+Business Bay
+Jumeirah Village Circle
+Arabian Ranches
+PAGE 10: INDIVIDUAL AREA GUIDE
+Every neighbourhood should have its own dedicated guide.
+Include:
+Large location photograph.
+Area overview.
+Residential character.
+Lifestyle and amenities.
+General transport and connectivity information.
+Property types.
+Buying and rental options.
+Relevant property listings.
+Related neighbourhoods.
+Enquiry call to action.
+Use original, useful editorial content rather than repetitive descriptions.
+Avoid making unsupported claims about prices, travel times, schools or amenities.
+PAGE 11: INSIGHTS / JOURNAL
+Create a contemporary real estate editorial section.
+Include article categories such as:
+Buying Guides.
+Selling Guides.
+Renting.
+Dubai Neighbourhoods.
+Property Investment.
+Market Insights.
+Create at least six sample articles with:
+Article title.
+Excerpt.
+Cover image.
+Category.
+Publication date, clearly identified as sample content.
+Reading time.
+Article detail link.
+Design this section like a quality architectural or property publication.
+PAGE 12: INDIVIDUAL ARTICLE
+Create a reusable article template.
+Include:
+Editorial headline.
+Subtitle.
+Main image.
+Author placeholder.
+Publication date.
+Reading time.
+Table of contents where appropriate.
+Structured article content.
+Related articles.
+Enquiry call to action.
+Make the layout comfortable for longer-form reading.
+PAGE 13: CONTACT
+Create a dedicated contact page with a professional and welcoming layout.
+Include:
+Contact introduction.
+Telephone.
+Email.
+WhatsApp.
+Office location.
+Opening hours.
+Google Maps or OpenStreetMap link.
+Enquiry form.
+Use placeholder contact information:
+Business: Zara Properties
+Location: Business Bay, Dubai, UAE
+Telephone: +971 50 000 0000
+Email: [hello@zaraproperties.example](mailto:hello@zaraproperties.example)
+Office hours: Monday–Friday, 9:00 AM–6:00 PM
+All contact details above are fictional placeholders and must be easy to replace.
+The contact form should include:
+Full name.
+Email address.
+Phone number.
+Enquiry type.
+Message.
+Consent checkbox.
+PAGE 14: FAQ
+Include organised FAQ sections covering:
+Buying property.
+Selling property.
+Renting property.
+Property viewings.
+Landlord services.
+Working with Zara Properties.
+Use an accessible accordion interaction.
+PAGE 15: PRIVACY POLICY
+Create a properly structured privacy policy placeholder page describing:
+Personal information collected.
+Enquiry form information.
+How information is used.
+Data storage and retention.
+Third-party services.
+Contact information for privacy enquiries.
+Clearly mark the policy as a template requiring legal review before publication.
+6. SAMPLE PROPERTY DATABASE
+Create a centralised JavaScript dataset containing at least 12 realistic fictional property listings.
+Use AED as the currency.
+Include a varied selection of property types and price points.
+Suggested sample dataset:
+Property
+Location
+Type
+Price
+Marina Horizon Residence
+Dubai Marina
+Apartment
+AED 2,450,000
+Skyline Residence
+Downtown Dubai
+Apartment
+AED 3,850,000
+Palm View Penthouse
+Palm Jumeirah
+Penthouse
+AED 8,900,000
+Creekside Apartments
+Business Bay
+Apartment
+AED 1,950,000
+Garden Lane Townhouse
+Arabian Ranches
+Townhouse
+AED 3,250,000
+JVC Modern Living
+JVC
+Apartment
+AED 1,150,000
+Marina Waterfront Home
+Dubai Marina
+Apartment
+AED 2,800,000
+Palm Garden Villa
+Palm Jumeirah
+Villa
+AED 12,500,000
+Downtown City Residence
+Downtown Dubai
+Apartment
+AED 2,700,000
+Business Bay Executive Home
+Business Bay
+Apartment
+AED 1,650,000
+Arabian Ranches Family Home
+Arabian Ranches
+Villa
+AED 4,200,000
+JVC Contemporary Townhouse
+JVC
+Townhouse
+AED 2,200,000
+Also create sample rental listings with realistic fictional rental prices displayed as AED per year.
+Each property should have a unique identifier and complete data fields, including:
+Property ID.
+Title.
+Transaction type.
+Property type.
+Location.
+Price.
+Bedrooms.
+Bathrooms.
+Area in square feet.
+Furnishing status.
+Parking.
+Description.
+Amenities.
+Image gallery.
+Featured status.
+Availability status.
+Property reference.
+Use centralised data rather than hardcoding individual property information into multiple HTML pages.
+All sample listings must be clearly identified as illustrative demo listings and not represented as confirmed available properties.
+7. FUNCTIONALITY AND INTERACTIONS
+The website must be genuinely interactive.
+Do not build static visual elements that merely look clickable.
+Implement the following functionality:
+Property search
+Search by location.
+Buy/rent selection.
+Filter by type.
+Filter by bedrooms.
+Filter by price.
+Filter by size where applicable.
+Sort results.
+Reset filters.
+Update the results count dynamically.
+Property navigation
+Dynamic property detail pages.
+Related properties.
+Search result navigation.
+Working breadcrumbs.
+Direct property URLs using query parameters or an equivalent simple routing approach.
+Favourites
+Save and remove properties.
+Persist saved properties using localStorage.
+Display saved properties on a dedicated favourites view or section.
+Contact and enquiry
+Form field validation.
+Required field validation.
+Email format validation.
+Clear success and error states.
+Property-specific enquiry context.
+WhatsApp contact links.
+Click-to-call links.
+Email links.
+UI interactions
+Responsive mobile navigation.
+Functional dropdown menus.
+Image gallery navigation.
+Image enlargement/lightbox.
+FAQ accordions.
+Search controls.
+Clear buttons.
+Active filter indicators.
+Back-to-top control where appropriate.
+Form handling
+Since this is a frontend-only website, do not pretend that forms are connected to a real CRM or email delivery service.
+Implement realistic client-side validation and confirmation states.
+For demonstration purposes, form submissions can be stored in localStorage.
+Clearly indicate that the demo submission has been recorded locally and that live deployment requires backend or CRM integration.
+Organise the code so a real API or CRM can be connected later without rebuilding the entire frontend.
+8. FOOTER
+Create a complete, consistent footer across the website.
+Include:
+Company
+About Zara Properties.
+Our Services.
+Contact.
+Properties
+Buy.
+Rent.
+Sell.
+Featured Properties.
+Explore Dubai
+Dubai Marina.
+Downtown Dubai.
+Palm Jumeirah.
+Business Bay.
+JVC.
+Arabian Ranches.
+Resources
+Insights.
+FAQs.
+Privacy Policy.
+Contact
+Phone.
+Email.
+WhatsApp.
+Business location.
+Include copyright information, social media placeholder links and a restrained brand signature.
+Do not use large decorative footer graphics.
+9. TECHNICAL IMPLEMENTATION
+Build the website using clean, maintainable vanilla HTML, CSS and JavaScript.
+Suggested project structure:
+zara-properties/ │ ├── index.html ├── properties.html ├── property.html ├── buy.html ├── rent.html ├── sell.html ├── landlords.html ├── about.html ├── locations.html ├── area-guide.html ├── insights.html ├── article.html ├── contact.html ├── faq.html ├── privacy.html │ ├── assets/ │ ├── images/ │ ├── icons/ │ └── logo/ │ ├── css/ │ ├── styles.css │ ├── responsive.css │ └── pages.css │ └── js/ ├── data.js ├── main.js ├── properties.js ├── forms.js ├── gallery.js └── navigation.js
+The exact structure may be improved where necessary, but preserve separation between HTML, CSS, data and JavaScript functionality.
+HTML requirements
+Semantic HTML5.
+Accessible forms.
+Proper heading hierarchy.
+Meaningful page titles.
+Descriptive links.
+Accessible navigation.
+Proper image alt attributes.
+Structured content.
+CSS requirements
+Centralised CSS variables for colours, typography, spacing and layout.
+Responsive layout system.
+Consistent design tokens.
+Reusable components where appropriate.
+Clear hover and focus states.
+Carefully designed mobile layouts.
+Minimal use of shadows.
+No excessive border radii.
+No decorative gradients.
+Avoid giant CSS files containing duplicated rules.
+JavaScript requirements
+Modular, readable code.
+Reusable functions.
+Centralised property data.
+Efficient event handling.
+Defensive error handling.
+No unnecessary global variables.
+Clear comments where useful.
+Avoid unnecessary dependencies.
+Routing
+The website must work as a static HTML website.
+Use individual HTML pages and query parameters for dynamic property, article and area guide content.
+For example:
+property.html?id=marina-horizon
+article.html?id=dubai-buying-guide
+area-guide.html?id=dubai-marina
+Ensure that direct navigation to these URLs loads the correct content.
+Include meaningful fallback pages for invalid IDs.
+Browser compatibility
+Ensure the website functions correctly in current versions of:
+Google Chrome.
+Safari.
+Microsoft Edge.
+Firefox.
+10. RESPONSIVE DESIGN
+The website must be fully responsive.
+Optimise for:
+Large desktop screens.
+Standard desktop screens.
+Tablets.
+Mobile phones.
+Do not simply shrink desktop layouts.
+Recompose sections appropriately for mobile.
+On mobile:
+Make navigation intuitive.
+Keep search controls usable.
+Make property photography prominent.
+Stack complex layouts intelligently.
+Preserve readable typography.
+Make enquiry actions easy to reach.
+Avoid horizontal overflow.
+Keep buttons and controls comfortably touch-accessible.
+Pay particular attention to property filtering, image galleries and contact forms on mobile.
+11. SEO AND PERFORMANCE
+Implement technical SEO fundamentals.
+Every page should have:
+Unique page title.
+Meta description.
+Proper heading structure.
+Canonical URL placeholder where appropriate.
+Descriptive image alt text.
+Open Graph metadata.
+Meaningful page URLs where possible.
+Internal linking.
+Add suitable structured data for real estate agency information, breadcrumbs and articles where the content supports it.
+Do not invent licence numbers, business identifiers, ratings or verified property data.
+Performance
+Optimise image sizes.
+Use responsive image techniques where possible.
+Lazy-load below-the-fold images.
+Avoid unnecessary JavaScript.
+Minimise layout shifts.
+Use efficient CSS.
+Avoid loading unnecessary external libraries.
+Ensure the site remains usable when external images or fonts fail.
+Aim for good Core Web Vitals.
+12. ACCESSIBILITY AND SECURITY
+Follow accessibility best practices and use WCAG 2.2 AA as the target standard.
+Include:
+Keyboard-accessible navigation.
+Visible focus states.
+Proper form labels.
+Accessible accordion controls.
+Sufficient colour contrast.
+Meaningful alt text.
+Screen-reader-friendly status messages.
+Reduced-motion support.
+Properly labelled interactive controls.
+Use secure external links where appropriate.
+Do not expose sensitive data in client-side JavaScript.
+Implement a privacy-conscious foundation, including a privacy policy placeholder and an appropriate cookie consent mechanism if non-essential tracking is introduced.
+13. BRAND CONTENT AND COPYWRITING
+Write all website content specifically for Zara Properties.
+The writing style should be:
+Professional.
+Confident.
+Clear.
+Knowledgeable.
+Approachable.
+Concise.
+Contemporary.
+Avoid generic marketing phrases such as:
+"Discover the extraordinary."
+"Elevate your lifestyle."
+"Where dreams become reality."
+"Experience luxury like never before."
+"Your gateway to excellence."
+Avoid repetitive marketing copy and excessive exclamation marks.
+Use specific, useful language.
+For example:
+Instead of "We offer exceptional real estate solutions," write:
+"From your first property search to the final handover, we help you make informed decisions at every stage."
+Create meaningful content for every page.
+Do not use lorem ipsum.
+Use fictional details where needed, but clearly identify demo listings, team profiles, contact details, testimonials and other sample material.
+If sample testimonials are included, mark them as illustrative examples rather than genuine client reviews. Do not publish fake ratings or pretend that fictional reviews are verified.
+14. FINAL DESIGN QUALITY EXPECTATIONS
+The finished experience should communicate:
+Trust: Visitors feel they are dealing with a professional property consultancy.
+Expertise: The website demonstrates familiarity with Dubai neighbourhoods and the property discovery process.
+Clarity: Property information is organised, understandable and easy to navigate.
+Quality: Photography, composition, typography and layout are carefully considered.
+Functionality: The visitor can genuinely search, filter, explore, save and enquire about properties.
+Distinctiveness: Zara Properties has a recognisable visual identity rather than a generic real estate template.
+The overall result should feel like a contemporary architectural and property publication combined with a high-performing property consultancy website.
+Do not prioritise visual novelty over usability.
+Do not prioritise minimalism over useful content.
+Do not prioritise animation over performance.
+Every element must have a clear purpose.
+15. DELIVERY REQUIREMENTS
+Build the complete website, not just a homepage mockup.
+Deliver:
+All HTML pages.
+All CSS files.
+All JavaScript files.
+Centralised sample property data.
+All necessary navigation and routing functionality.
+Image source documentation.
+A README containing setup and usage instructions.
+A clear list of placeholder details that need replacing before launch.
+The website should run locally without requiring a complex build process or framework installation.
+Use reliable publicly accessible image sources. Document the source and any applicable licensing requirements for the images used.
+Before considering the project complete, test:
+Every page loads.
+Every navigation link works.
+Property searches return correct results.
+Filters can be combined and reset.
+Property detail pages load the correct property.
+Favourites persist after refresh.
+Contact forms validate correctly.
+Gallery controls work.
+Mobile navigation works.
+All major layouts work on mobile.
+No buttons are decorative or non-functional.
+No broken internal links.
+No unnecessary console errors.
+No missing images without fallbacks.
+If a feature requires a backend or third-party API, implement the best functional frontend demonstration possible and document the integration requirement honestly.
+Do not stop after building the homepage. Do not provide just a design preview. Do not omit pages because of implementation complexity. Complete the entire project.
+FINAL CREATIVE PRINCIPLE
+Create a real estate website for Zara Properties that looks professionally art-directed by a high-end digital design studio, not assembled by an AI from familiar website patterns.
+The result should be timeless, sophisticated, architecturally inspired, visually distinctive and commercially effective.
+Prioritise original design thinking over convention.
+Prioritise brand identity over trends.
+Prioritise excellent composition over decorative effects.
+Prioritise property discovery and conversion over unnecessary visual complexity.
+The final website must look and feel like a real, established Dubai property consultancy with a strong and distinctive digital identity.

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubai Properties for Sale &amp; Rent | Zara Properties</title>
+  <meta name="description" content="Search and filter residential apartments, penthouses, villas, and townhouses across Dubai Marina, Downtown Dubai, Palm Jumeirah, Business Bay, JVC, and Arabian Ranches.">
+  <link rel="canonical" href="https://zaraproperties.example/properties.html">
+  <meta property="og:title" content="Dubai Properties for Sale &amp; Rent | Zara Properties">
+  <meta property="og:description" content="Filter and compare illustrative Dubai residential properties by location, type, bedrooms, size, and AED budget.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body data-page="properties">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <div class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+          <span aria-current="page">Properties</span>
+        </nav>
+        <span class="t-eyebrow">Residential Portfolio</span>
+        <h1 class="page-header__title">Properties in Dubai</h1>
+        <p class="page-header__lead">Search residential homes for sale and annual lease across Dubai’s core districts. All entries below are illustrative demo listings.</p>
+      </div>
+    </div>
+
+    <section class="filters-bar" aria-label="Property Filters">
+      <div class="container">
+        <form id="properties-filter-form">
+          <div class="filters-grid">
+            <div class="form-field">
+              <label class="form-label" for="filter-transaction">Buy or Rent</label>
+              <select class="form-control" id="filter-transaction" name="transaction">
+                <option value="all">All (Buy &amp; Rent)</option>
+                <option value="buy">For Sale</option>
+                <option value="rent">For Rent</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="filter-location">Location</label>
+              <select class="form-control" id="filter-location" name="location">
+                <option value="all">All Dubai areas</option>
+                <option value="Dubai Marina">Dubai Marina</option>
+                <option value="Downtown Dubai">Downtown Dubai</option>
+                <option value="Palm Jumeirah">Palm Jumeirah</option>
+                <option value="Business Bay">Business Bay</option>
+                <option value="JVC">Jumeirah Village Circle (JVC)</option>
+                <option value="Arabian Ranches">Arabian Ranches</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="filter-type">Property Type</label>
+              <select class="form-control" id="filter-type" name="type">
+                <option value="all">All types</option>
+                <option value="Apartment">Apartment</option>
+                <option value="Penthouse">Penthouse</option>
+                <option value="Villa">Villa</option>
+                <option value="Townhouse">Townhouse</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="filter-min-price">Min Price (AED)</label>
+              <select class="form-control" id="filter-min-price" name="minPrice">
+                <option value="">No minimum</option>
+                <option value="100000">AED 100,000</option>
+                <option value="200000">AED 200,000</option>
+                <option value="1000000">AED 1,000,000</option>
+                <option value="2000000">AED 2,000,000</option>
+                <option value="3500000">AED 3,500,000</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="filter-max-price">Max Price (AED)</label>
+              <select class="form-control" id="filter-max-price" name="maxPrice">
+                <option value="">No maximum</option>
+                <option value="150000">AED 150,000</option>
+                <option value="300000">AED 300,000</option>
+                <option value="2000000">AED 2,000,000</option>
+                <option value="3500000">AED 3,500,000</option>
+                <option value="5000000">AED 5,000,000</option>
+                <option value="15000000">AED 15,000,000</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="filter-bedrooms">Bedrooms</label>
+              <select class="form-control" id="filter-bedrooms" name="bedrooms">
+                <option value="">Any bedrooms</option>
+                <option value="1">1+ Bedroom</option>
+                <option value="2">2+ Bedrooms</option>
+                <option value="3">3+ Bedrooms</option>
+                <option value="4">4+ Bedrooms</option>
+                <option value="5">5+ Bedrooms</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="filter-bathrooms">Bathrooms</label>
+              <select class="form-control" id="filter-bathrooms" name="bathrooms">
+                <option value="">Any bathrooms</option>
+                <option value="2">2+ Bathrooms</option>
+                <option value="3">3+ Bathrooms</option>
+                <option value="4">4+ Bathrooms</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="filter-min-size">Minimum Size</label>
+              <select class="form-control" id="filter-min-size" name="minSize">
+                <option value="">Any size</option>
+                <option value="900">900+ sq ft</option>
+                <option value="1400">1,400+ sq ft</option>
+                <option value="2000">2,000+ sq ft</option>
+                <option value="3000">3,000+ sq ft</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="filter-furnishing">Furnishing</label>
+              <select class="form-control" id="filter-furnishing" name="furnishing">
+                <option value="all">Any furnishing</option>
+                <option value="Furnished">Furnished</option>
+                <option value="Semi-Furnished">Semi-Furnished</option>
+                <option value="Unfurnished">Unfurnished</option>
+              </select>
+            </div>
+
+            <div class="form-field" style="justify-content:flex-end;">
+              <button type="button" id="filters-reset-btn" class="btn btn--outline" style="width:100%;">Reset Filters</button>
+            </div>
+          </div>
+
+          <div class="filters-footer">
+            <div class="view-tabs" role="tablist" aria-label="Listing View">
+              <button type="button" id="tab-all-properties" class="view-tab is-active">All Listings</button>
+              <button type="button" id="tab-saved-properties" class="view-tab">Saved Properties (<span id="saved-tab-count">0</span>)</button>
+            </div>
+
+            <span id="active-criteria-text" class="meta-line">Showing all illustrative Dubai listings</span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section--compact">
+      <div class="container">
+        <div class="results-toolbar">
+          <p class="results-count" id="results-count-text" aria-live="polite">Loading properties...</p>
+          <div class="results-sort">
+            <label for="sort-select">Sort by</label>
+            <select class="form-control" id="sort-select" style="width:auto;min-width:200px;">
+              <option value="newest">Newest listings</option>
+              <option value="price-asc">Price: Low to high</option>
+              <option value="price-desc">Price: High to low</option>
+              <option value="size-desc">Largest properties</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="properties-results-mount"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

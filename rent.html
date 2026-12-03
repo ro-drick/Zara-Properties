@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rent Property in Dubai | Zara Properties</title>
+  <meta name="description" content="Find residential apartments and villas for annual rent across Dubai Marina, Downtown Dubai, Business Bay, Palm Jumeirah, JVC, and Arabian Ranches.">
+  <link rel="canonical" href="https://zaraproperties.example/rent.html">
+  <meta property="og:title" content="Rent Property in Dubai | Zara Properties">
+  <meta property="og:description" content="Search annual Dubai rentals and request accompanied viewings with Zara Properties.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body data-page="rent">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <div class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+          <span aria-current="page">Rent Property</span>
+        </nav>
+        <span class="t-eyebrow">Tenant Advisory</span>
+        <h1 class="page-header__title">Renting a home in Dubai, made straightforward.</h1>
+        <p class="page-header__lead">Search annual leases, inspect properties with an advisor, and navigate tenancy documentation with transparent expectations.</p>
+      </div>
+    </div>
+
+    <section class="section--compact" style="border-bottom:1px solid var(--color-divider);">
+      <div class="container">
+        <form id="rent-quick-search" class="hero-search" style="margin-top:0;">
+          <div class="hero-search__fields" style="grid-template-columns:1.4fr 1fr 1fr auto;">
+            <div class="form-field">
+              <label class="form-label" for="rent-location">Neighbourhood</label>
+              <select class="form-control" id="rent-location">
+                <option value="all">All Dubai areas</option>
+                <option value="Dubai Marina">Dubai Marina</option>
+                <option value="Downtown Dubai">Downtown Dubai</option>
+                <option value="Palm Jumeirah">Palm Jumeirah</option>
+                <option value="Business Bay">Business Bay</option>
+                <option value="JVC">JVC</option>
+                <option value="Arabian Ranches">Arabian Ranches</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="rent-bedrooms">Bedrooms</label>
+              <select class="form-control" id="rent-bedrooms">
+                <option value="">Any</option>
+                <option value="1">1+ Bed</option>
+                <option value="2">2+ Beds</option>
+                <option value="3">3+ Beds</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="rent-budget">Max Annual Rent (AED)</label>
+              <select class="form-control" id="rent-budget">
+                <option value="">Any annual budget</option>
+                <option value="130000">Up to AED 130,000 / yr</option>
+                <option value="220000">Up to AED 220,000 / yr</option>
+                <option value="300000">Up to AED 300,000 / yr</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--primary hero-search__submit">Search Rentals</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="t-eyebrow">Annual Leases</span>
+            <h2 class="section-header__title">Featured rental listings</h2>
+          </div>
+          <a href="properties.html?transaction=rent" class="text-link">All properties to rent</a>
+        </div>
+        <div class="areas-grid" id="rent-featured-mount"></div>
+      </div>
+    </section>
+
+    <section class="section section--surface section--bordered">
+      <div class="container">
+        <div class="split-section">
+          <div>
+            <span class="t-eyebrow">Tenant Guidance</span>
+            <h2 class="section-header__title">How we help tenants settle in</h2>
+            <p class="section-header__sub">Relocating within Dubai or arriving from abroad often involves comparing cheque schedules, district cooling arrangements, and building rules across different districts.</p>
+            <p class="section-header__sub">We prepare concise viewing itineraries, confirm furnishing and maintenance responsibilities upfront, and support smooth key handover.</p>
+            <div style="margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:0.75rem;">
+              <a href="article.html?id=renting-in-dubai-considerations" class="text-link">Read our tenant guide</a>
+              <a href="area-guide.html?id=business-bay" class="text-link">Business Bay guide</a>
+              <a href="area-guide.html?id=dubai-marina" class="text-link">Dubai Marina guide</a>
+            </div>
+          </div>
+
+          <div style="background:var(--color-white);border:1px solid var(--color-divider);padding:2rem;">
+            <span class="t-eyebrow">Viewing Request</span>
+            <h2 style="font-size:1.5rem;margin-bottom:1.25rem;">Request rental viewings</h2>
+            <form data-zara-form="rental-viewing" data-success-title="Rental request saved locally">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label class="form-label" for="rent-name">Full name</label>
+                  <input class="form-control" id="rent-name" name="fullName" type="text" required data-label="Full name">
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="rent-email">Email</label>
+                  <input class="form-control" id="rent-email" name="email" type="email" required data-label="Email">
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="rent-phone">Telephone / WhatsApp</label>
+                  <input class="form-control" id="rent-phone" name="phone" type="tel" required data-label="Telephone">
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="rent-notes">Preferred districts, move-in date &amp; annual budget</label>
+                  <textarea class="form-control" id="rent-notes" name="notes"></textarea>
+                </div>
+                <div class="form-field form-field--full">
+                  <button type="submit" class="btn btn--primary">Submit Viewing Request</button>
+                  <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>
+                </div>
+              </div>
+              <p class="form-note">Direct desk: +971 50 000 0000 · hello@zaraproperties.example (sample placeholder).</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow">
+        <span class="t-eyebrow">Common Questions</span>
+        <h2 class="section-header__title" style="margin-bottom:1.5rem;">Rental FAQs</h2>
+        <div class="accordion">
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="rent-faq-1">
+              <span>How are annual rental payments structured?</span>
+              <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="accordion__panel" id="rent-faq-1" hidden>
+              <p>Rents are quoted annually in AED and commonly settled in 1 to 4 post-dated cheques depending on landlord agreement, along with a refundable security deposit.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="rent-faq-2">
+              <span>Are utilities and chiller fees included in rent?</span>
+              <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="accordion__panel" id="rent-faq-2" hidden>
+              <p>In most standard unfurnished leases, DEWA electricity, water, and internet are arranged by the tenant. District cooling (chiller) varies by building—we confirm this clearly prior to offer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
